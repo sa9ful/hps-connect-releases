@@ -1,6 +1,6 @@
 # এইচপিএস কানেক্ট — অ্যাপ ডাউনলোড
 
-সর্বশেষ অ্যাপ: [HPS-Connect-latest.apk](https://github.com/sa9ful/hps-connect-releases/raw/main/HPS-Connect-latest.apk) (v1.24.0)
+সর্বশেষ অ্যাপ: [HPS-Connect-latest.apk](https://github.com/sa9ful/hps-connect-releases/raw/main/HPS-Connect-latest.apk) (v1.25.0)
 
 ছোট ফাইল (৪০ MB, প্রায় সব নতুন ফোনে চলে): [HPS-Connect-latest-arm64.apk](https://github.com/sa9ful/hps-connect-releases/raw/main/HPS-Connect-latest-arm64.apk)
 
@@ -10,17 +10,17 @@
 
 ## উইন্ডোজ কম্পিউটার/ল্যাপটপ (৬৪-বিট)
 
-[HPS-Connect-Setup-latest.exe](https://github.com/sa9ful/hps-connect-releases/raw/main/HPS-Connect-Setup-latest.exe) (v1.24.0, ২৯ MB, মাসিক পেমেন্ট ব্যবস্থা)
+[HPS-Connect-Setup-latest.exe](https://github.com/sa9ful/hps-connect-releases/raw/main/HPS-Connect-Setup-latest.exe) (v1.25.0, ২৯ MB, নতুন লগইন পাতা ও চলন্ত নোটিশ লাইন)
 
 ফাইলটি নামিয়ে দুই ক্লিক করে ইনস্টল করুন। "Windows protected your PC" দেখালে "More info" > "Run anyway" চাপুন।
 ফোনের মতো একই আইডি/পাসওয়ার্ডে লগইন, একই ডেটা। পুশ নোটিফিকেশন ও কল শুধু ফোনে; কম্পিউটারে অ্যাপ খোলা থাকলে নোটিশের নোটিফিকেশন আসে।
 
-## এই ভার্সনে নতুন (1.24.0)
+## এই ভার্সনে নতুন (1.25.0)
 
-মাসিক পেমেন্ট ব্যবস্থা: প্রতি মাসের ৫ তারিখ থেকে পেমেন্ট বাকি থাকলে সুপার অ্যাডমিন ছাড়া সবার অ্যাপ বন্ধ থাকবে। প্রিন্সিপাল ও ইনচার্জরা টাকার অঙ্ক ও বিকাশ QR দেখবেন, অন্যরা শুধু বার্তা। পেমেন্টের পর সুপার অ্যাডমিন 'মাসিক পেমেন্ট' পাতা থেকে সবার জন্য অ্যাপ খুলে দেবেন।
+কম্পিউটার অ্যাপ: নতুন লগইন পাতা (পুরো স্ক্রিন সৌরজগৎ, ঝাপসা কাচের লগইন কার্ড) এবং ড্যাশবোর্ডের ওপরে সর্বশেষ ৩টা নোটিশের চলন্ত শিরোনাম (ক্লিক করলে নোটিশ খোলে)। পুরো অ্যাপের নিরাপত্তা ও মান যাচাই করা হয়েছে।
 
 ## সব ভার্সন
 
+- [HPS-Connect-1.25.0.apk](https://github.com/sa9ful/hps-connect-releases/raw/main/HPS-Connect-1.25.0.apk)
 - [HPS-Connect-1.24.0.apk](https://github.com/sa9ful/hps-connect-releases/raw/main/HPS-Connect-1.24.0.apk)
 - [HPS-Connect-1.23.0.apk](https://github.com/sa9ful/hps-connect-releases/raw/main/HPS-Connect-1.23.0.apk)
-- [HPS-Connect-1.22.1.apk](https://github.com/sa9ful/hps-connect-releases/raw/main/HPS-Connect-1.22.1.apk)

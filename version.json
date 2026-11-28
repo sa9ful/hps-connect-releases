@@ -1,8 +1,8 @@
 {
-  "version": "1.24.0",
-  "build_number": 3142,
-  "apk_url": "https://github.com/sa9ful/hps-connect-releases/raw/main/HPS-Connect-1.24.0.apk",
+  "version": "1.25.0",
+  "build_number": 3143,
+  "apk_url": "https://github.com/sa9ful/hps-connect-releases/raw/main/HPS-Connect-1.25.0.apk",
   "latest_apk_url": "https://github.com/sa9ful/hps-connect-releases/raw/main/HPS-Connect-latest.apk",
-  "release_notes": "মাসিক পেমেন্ট ব্যবস্থা: প্রতি মাসের ৫ তারিখ থেকে পেমেন্ট বাকি থাকলে সুপার অ্যাডমিন ছাড়া সবার অ্যাপ বন্ধ থাকবে। প্রিন্সিপাল ও ইনচার্জরা টাকার অঙ্ক ও বিকাশ QR দেখবেন, অন্যরা শুধু বার্তা। পেমেন্টের পর সুপার অ্যাডমিন 'মাসিক পেমেন্ট' পাতা থেকে সবার জন্য অ্যাপ খুলে দেবেন।",
-  "released_at": "2026-11-28T19:50:00Z"
+  "release_notes": "কম্পিউটার অ্যাপ: নতুন লগইন পাতা (পুরো স্ক্রিন সৌরজগৎ, ঝাপসা কাচের লগইন কার্ড) এবং ড্যাশবোর্ডের ওপরে সর্বশেষ ৩টা নোটিশের চলন্ত শিরোনাম (ক্লিক করলে নোটিশ খোলে)। পুরো অ্যাপের নিরাপত্তা ও মান যাচাই করা হয়েছে।",
+  "released_at": "2026-11-28T20:25:00Z"
 }
