@@ -1,6 +1,6 @@
 # এইচপিএস কানেক্ট — অ্যাপ ডাউনলোড
 
-সর্বশেষ অ্যাপ: [HPS-Connect-latest.apk](https://github.com/sa9ful/hps-connect-releases/raw/main/HPS-Connect-latest.apk) (v1.22.1)
+সর্বশেষ অ্যাপ: [HPS-Connect-latest.apk](https://github.com/sa9ful/hps-connect-releases/raw/main/HPS-Connect-latest.apk) (v1.23.0)
 
 ছোট ফাইল (৪০ MB, প্রায় সব নতুন ফোনে চলে): [HPS-Connect-latest-arm64.apk](https://github.com/sa9ful/hps-connect-releases/raw/main/HPS-Connect-latest-arm64.apk)
 
@@ -10,17 +10,17 @@
 
 ## উইন্ডোজ কম্পিউটার/ল্যাপটপ (৬৪-বিট)
 
-[HPS-Connect-Setup-latest.exe](https://github.com/sa9ful/hps-connect-releases/raw/main/HPS-Connect-Setup-latest.exe) (v1.22.1, ২৮ MB, পরিষ্কার ড্যাশবোর্ড, লগইন থাকা ডিভাইস, অ্যাপ লক)
+[HPS-Connect-Setup-latest.exe](https://github.com/sa9ful/hps-connect-releases/raw/main/HPS-Connect-Setup-latest.exe) (v1.23.0, ২৮ MB, মহাকাশের লগইন পাতা, আবাসিক শ্রেণি, হাই সেকশনের টিফিন)
 
 ফাইলটি নামিয়ে দুই ক্লিক করে ইনস্টল করুন। "Windows protected your PC" দেখালে "More info" > "Run anyway" চাপুন।
 ফোনের মতো একই আইডি/পাসওয়ার্ডে লগইন, একই ডেটা। পুশ নোটিফিকেশন ও কল শুধু ফোনে; কম্পিউটারে অ্যাপ খোলা থাকলে নোটিশের নোটিফিকেশন আসে।
 
-## এই ভার্সনে নতুন (1.22.1)
+## এই ভার্সনে নতুন (1.23.0)
 
-কম্পিউটারের অ্যাপে ড্যাশবোর্ড এখন পরিষ্কার: বাঁ পাশের সাইডবারে যেসব বোতাম আছে, সেগুলো আর ড্যাশবোর্ডে দেখায় না; শুধু বাকি টাস্ক, চলমান পোল, সারসংক্ষেপের মতো তথ্যের কার্ড থাকে। ফোনের অ্যাপ আগের মতোই।
+আবাসিক ১ম থেকে ১০ম শ্রেণি এখন আলাদা (শুধু Boys শাখা), শিক্ষার্থী তালিকা, শ্রেণি শিক্ষক, প্রতিযোগিতা ও প্রমোশন অনাবাসিক থেকে আলাদা। কেজি শ্রেণি বাদ। পরীক্ষার টিফিনে হাই সেকশনের (৩য়-১০ম) আলাদা চার্ট ও PDF, রুম নম্বর ৫০১ থেকে। কম্পিউটারের লগইন পাতায় স্কুলের লোগো সূর্যের মতো, চারপাশে ৮টা গ্রহ ঘোরে, মাউসে ঘোরানো ও স্ক্রলে বড়-ছোট করা যায়।
 
 ## সব ভার্সন
 
+- [HPS-Connect-1.23.0.apk](https://github.com/sa9ful/hps-connect-releases/raw/main/HPS-Connect-1.23.0.apk)
 - [HPS-Connect-1.22.1.apk](https://github.com/sa9ful/hps-connect-releases/raw/main/HPS-Connect-1.22.1.apk)
 - [HPS-Connect-1.22.0.apk](https://github.com/sa9ful/hps-connect-releases/raw/main/HPS-Connect-1.22.0.apk)
-- [HPS-Connect-1.21.0.apk](https://github.com/sa9ful/hps-connect-releases/raw/main/HPS-Connect-1.21.0.apk)
