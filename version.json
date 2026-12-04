@@ -1,8 +1,8 @@
 {
-  "version": "1.28.0",
-  "build_number": 3146,
-  "apk_url": "https://github.com/sa9ful/hps-connect-releases/raw/main/HPS-Connect-1.28.0.apk",
+  "version": "1.28.1",
+  "build_number": 3148,
+  "apk_url": "https://github.com/sa9ful/hps-connect-releases/raw/main/HPS-Connect-1.28.1.apk",
   "latest_apk_url": "https://github.com/sa9ful/hps-connect-releases/raw/main/HPS-Connect-latest.apk",
-  "release_notes": "পরীক্ষার টিফিনে নতুন \"হিসাব (জমা-খরচ)\": প্রতিটি টিফিন তালিকার নিজের হিসাব শিট। জমা (তারিখ, উৎস, টাকা, নোট) আর খরচ (তারিখ, খাবারের ধরন, খাবারের পরিমাণ, জনপ্রতি, টাকা, ভাউচার)। মোট জমা, মোট খরচ, অবশিষ্ট ও খাবারের ধরন অনুযায়ী খরচ। প্রতিটি যোগ, বদল ও মোছার লগ (কে, কখন, আগের ও নতুন মান)। শুধু খাদ্য বিভাগ, সেকশন ইনচার্জ, প্রিন্সিপাল ও সুপার অ্যাডমিন দেখতে পারেন। কালপুরুষ ফন্ট ও লোগোসহ PDF।",
-  "released_at": "2026-12-04T11:40:00Z"
+  "release_notes": "টিফিনের হিসাবের PDF-এ উপরে ডানের লোগো আর কাটে না, আর পাতার মাঝখানে বড় হালকা লোগো (ওয়াটারমার্ক)। কম্পিউটারেও হিসাব PDF চাকায় স্ক্রল ও জুম হয়।",
+  "released_at": "2026-12-04T12:10:00Z"
 }
