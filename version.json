@@ -1,8 +1,8 @@
 {
-  "version": "1.29.0",
-  "build_number": 3149,
-  "apk_url": "https://github.com/sa9ful/hps-connect-releases/raw/main/HPS-Connect-1.29.0.apk",
+  "version": "1.30.0",
+  "build_number": 3151,
+  "apk_url": "https://github.com/sa9ful/hps-connect-releases/raw/main/HPS-Connect-1.30.0.apk",
   "latest_apk_url": "https://github.com/sa9ful/hps-connect-releases/raw/main/HPS-Connect-latest.apk",
-  "release_notes": "প্রিন্সিপালের মতো জুনিয়র, হাই ও আবাসিক ইনচার্জও এখন যেকোনো সক্রিয় শিক্ষক/স্টাফকে খাদ্য বিভাগের (পরীক্ষার টিফিন) দায়িত্ব দিতে ও বাদ দিতে পারবেন। প্রোফাইলে বাটন আর \"অ্যাকাউন্ট সম্পাদনা\" পাতায় নতুন সুইচ।",
-  "released_at": "2026-12-08T04:00:00Z"
+  "release_notes": "স্কুলের নতুন অফিশিয়াল লোগো: অ্যাপ আইকন, শুরুর পর্দা, লগইন, মেনু আর অ্যাপ থেকে তৈরি সব PDF-এ এখন নতুন লোগো।",
+  "released_at": "2026-12-08T07:40:00Z"
 }
